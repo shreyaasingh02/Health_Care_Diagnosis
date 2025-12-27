@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Disease Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>🩺 Health Info Form</h1>
+    <form action="predict" method="post">
+      <label>Name:</label>
+      <input type="text" name="name" placeholder="Enter your name" required>
+
+      <label>Age:</label>
+      <input type="number" name="age" required>
+
+      <label>Gender:</label>
+      <select name="gender" required>
+        <option value="">Select</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <label>Symptoms:</label>
+      <input type="text" name="symptoms" placeholder="e.g. fever, cough" required>
+
+      <button type="submit">Get Recommendation</button>
+    </form>
+  </div>
+</body>
+</html>
