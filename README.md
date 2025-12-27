@@ -1,0 +1,1 @@
+# A Java-based application that analyzes user-provided symptoms to identify possible health issues. The project focuses on logical decision-making, accuracy, and providing quick health-related insights based on input data.
